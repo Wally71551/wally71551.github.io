@@ -1,0 +1,22 @@
+{
+  "posts": [
+    {
+      "postID": "2026-05-03_TestPost",
+      "title": "Test Title 2",
+      "postDate": "2026-06-01",
+      "coverImageURL": "Placeholder"
+    },
+    {
+      "postID": "2026-05-02_TestPost",
+      "title": "Test Title 2",
+      "postDate": "2026-05-02",
+      "coverImageURL": "Placeholder"
+    },
+    {
+      "postID": "2026-05-01_TestPost",
+      "title": "Test Title",
+      "postDate": "2026-05-01",
+      "coverImageURL": "Placeholder"
+    }
+  ]
+}

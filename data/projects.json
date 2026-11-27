@@ -689,11 +689,13 @@
       "platformIDs": [
         {
           "platform": "ps4",
-          "releaseDate": "2018-03-06"
+          "releaseDate": "2018-03-06",
+          "overrideImage": ""
         },
         {
           "platform": "xbox1",
-          "releaseDate": "2018-03-06"
+          "releaseDate": "2018-03-06",
+          "overrideImage": ""
         }
       ],
       "musicList": [
@@ -718,6 +720,14 @@
         "ffxv_tenebrae",
         "ffxv_nox_8bit",
         "ffxv_nox"
+      ],
+      "collectionItems": [
+        "FINAL FANTASY XV",
+        "FINAL FANTASY XV: EPISODE GLADIOLUS",
+        "FINAL FANTASY XV: EPISODE PROMPTO",
+        "FINAL FANTASY XV MULTIPLAYER: COMRADES",
+        "FINAL FANTASY XV: EPISODE IGNIS",
+        "FINAL FANTASY XV ROYAL PACK"
       ],
       "description": ""
     },
@@ -1548,7 +1558,15 @@
       "musicList": [
         "la_noire_main"
       ],
-      "collectionItems": [],
+      "collectionItems": [
+        "L.A. Noire",
+        "Nicholson Electroplating",
+        "Reefer Madness",
+        "The Consul's Car",
+        "The Naked City",
+        "A Slip of the Tongue",
+        "The Badge Pursuit"
+      ],
       "description": ""
     },
     {
@@ -2312,6 +2330,33 @@
       "musicList": [
         "bw_dragonspiral"
       ]
+    },
+    {
+      "projectID": "ff15plat",
+      "projectName": "PLATINUM DEMO – FINAL FANTASY XV",
+      "projectType": "Demo",
+      "imageSrc": "FFXVPlatinum",
+      "seriesID": "ff",
+      "platformIDs": [
+        {
+          "platform": "ps4",
+          "releaseDate": "2016-03-30",
+          "overrideImage": ""
+        },
+        {
+          "platform": "xbox1",
+          "releaseDate": "2016-03-30",
+          "overrideImage": ""
+        }
+      ],
+      "musicList": [
+        "ffxvpehd_sots",
+        "ffxv_somnus",
+        "ffxvr_medley",
+        "ffxv_jazzmedley"
+      ],
+      "collectionItems": [],
+      "description": ""
     },
     {
       "projectID": "pokken",

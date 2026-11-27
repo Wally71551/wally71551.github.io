@@ -90,6 +90,7 @@ class SiteHeader extends HTMLElement {
                         <li><a href="/projects.html"><p>Project Library</p></a></li>
                         <li><a href="/totd.html"><p>Track of the Day</p></a></li>
                         <li><a href="/reviews.html"><p>Reviews</p></a></li>
+                        <li><a href="/postList.html"><p>Posts</p></a></li>
                         <li><a href="/timeline.html"><p>Timeline</p></a></li>
                     </ul>
                 </nav>
@@ -125,7 +126,7 @@ class SiteFooterCopyright extends HTMLElement {
         this.innerHTML = `
         <div class="footer-copyright">
             <p>© 2026 Wally71551 | All rights reserved.</p>
-            <p style="font-size:0.8em;">Site Version v0.5.1</p>
+            <p style="font-size:0.8em;">Site Version v0.6</p>
             <p style="font-size: 1em; padding-top:0.6rem;">Uicons by <a href="https://www.flaticon.com/uicons">Flaticon</a>
         </div>
         `

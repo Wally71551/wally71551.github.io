@@ -46,6 +46,12 @@ async function LoadTOTDData()
     return json.totd;
 }
 
+async function LoadPostListData()
+{
+    let json = await LoadFromJSON('data/postList.json');
+    return json.posts;
+}
+
 async function LoadFromJSON(jsonPath)
 {
     let response = await fetch(jsonPath);
@@ -68,11 +74,6 @@ function GetSeriesPicture(id)
     return "https://img.wally71551.workers.dev/series/" + id + ".jpg";
 }
 
-function GetPlatformPicture(id)
-{
-    return "https://img.wally71551.workers.dev/platforms/" + id + ".webp";
-}
-
 function GetMusicPicture(id)
 {
     return "https://img.wally71551.workers.dev/music/" + id + ".jpg";
@@ -86,4 +87,14 @@ function GetReviewPicture(id)
 function GetTOTDPicture(id)
 {
     return "https://img.wally71551.workers.dev/totd/" + id + ".jpg";
+}
+
+function GetPostHeaderPicture(id)
+{
+    return "https://img.wally71551.workers.dev/posts/" + id + ".jpg";
+}
+
+function GetPostContentPicture(id)
+{
+    return "https://img.wally71551.workers.dev/posts/content/" + id + ".jpg";
 }

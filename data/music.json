@@ -570,11 +570,19 @@
       ],
       "musicType": "Remix",
       "linkedTracks": [],
+      "extraNotes": [
+        {
+          "linkedProject": "ff15plat",
+          "note": "This track does not feature on <em>PLATINUM DEMO – FINAL FANTASY XV</em>'s soundtrack release, but is used within the demo itself."
+        }
+      ],
+      "imageSrc": "",
       "youtubeLink": "https://youtu.be/8CwH8ZXnFig",
       "bandcampLink": "",
       "extraLinks": [],
       "linkedAlbumID": "wally71551_og",
       "linkedAlbumTrack": 61,
+      "shouldShowLinkedAlbum": false,
       "description": "Made for the release of <em>FINAL FANTASY XV POCKET EDITION HD</em> on PlayStation 4 and Xbox One, on September 7th 2018.\n\nWhen arranging this piece, I wanted to capture the original feel at the beginning of the track, so I used a string quartet with solo clarinet to give the isolated, empty vibe that the original uses. The orchestration expands throughout the piece until I introduce a full orchestra, with marching percussion to differentiate the remix from the original."
     },
     {
@@ -1617,11 +1625,19 @@
           ]
         }
       ],
+      "extraNotes": [
+        {
+          "linkedProject": "ff15plat",
+          "note": "<em>Somnus (Instrumental Version)</em> appears on the soundtrack release <em>PLATINUM DEMO FINAL FANTASY XV ORIGINAL SOUNDTRACK PlayStation Plus Edition</em>. <em>OMNIS LACRIMA</em> is not on that release, but is featured within <em>PLATINUM DEMO – FINAL FANTASY XV</em> itself."
+        }
+      ],
+      "imageSrc": "",
       "youtubeLink": "https://youtu.be/sosxeU5nddM",
       "bandcampLink": "",
       "extraLinks": [],
       "linkedAlbumID": "wally71551_og",
       "linkedAlbumTrack": 36,
+      "shouldShowLinkedAlbum": false,
       "description": "REUPLOAD: Reuploaded due to an audio error.\n\nThe medley uses a symphonic jazz style; the orchestral style is a big part of the Final Fantasy XV soundtrack so it helped to link the medley more to the game by making light use of an orchestral string section and horns.\n\nThe medley changes track often as a sorts of whistle-stop tour of Final Fantasy XV's soundtrack to celebrate the Pocket Edition in a jazz style."
     },
     {
@@ -2017,11 +2033,19 @@
       ],
       "musicType": "Remix",
       "linkedTracks": [],
+      "extraNotes": [
+        {
+          "linkedProject": "ff15plat",
+          "note": "The instrumental version of this track, titled <em>Somnus (Instrumental Version)</em>, appears on the soundtrack release <em>PLATINUM DEMO FINAL FANTASY XV ORIGINAL SOUNDTRACK PlayStation Plus Edition</em>."
+        }
+      ],
+      "imageSrc": "",
       "youtubeLink": "https://youtu.be/qUxbghJllao",
       "bandcampLink": "",
       "extraLinks": [],
       "linkedAlbumID": "wally71551_og",
       "linkedAlbumTrack": 51,
+      "shouldShowLinkedAlbum": false,
       "description": "This was a project I started many months ago, and finally got around to completing it. I merged parts of the piano arrangement into the main track, creating different textures throughout. In the track I build and build the instrumentation, coming to a head with a loud piano solo and then using a full orchestra before bringing the volume back down for the ending.\n\nThe use of piano as a featured instrument throughout the track because it is used throughout the game's soundtrack as a prominent instrument. This adds a stylistic choice from the game and helps relate my remix to the game's soundtrack."
     },
     {

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post List — Wally71551</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<site-header></site-header>
+<body id="main">
+    <template id="post-grid">
+        <div class="grid-item">
+            <div class="grid-item-image-wrapper">
+                <img loading="lazy" src="" alt=""/>
+            </div>
+            <div class="music-title-wrapper post-title-wrapper">
+                <p class="project-title post-title"></p>
+                <em>
+                    <p class="project-subtitle post-subtitle"></p>
+                </em>
+            </div>
+        </div>
+    </template>
+
+    <div class="header-container">
+        <h1>Posts</h1>
+    </div>
+
+    <div class="page-content">
+        <div class="platform-content-grid post-content-grid">
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <site-footer-copyright></site-footer-copyright>
+    </footer>
+
+    <script src="scripts/dataLoad.js"></script>
+    <script src="scripts/pageLoad.js"></script>
+    <script src="scripts/postListLoad.js"></script>
+</body>
+</html>
